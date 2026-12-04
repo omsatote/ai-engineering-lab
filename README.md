@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner1.svg" alt="AI Engineering Lab banner" width="100%"/>
+  <img src="assets/banne1r.svg" alt="AI Engineering Lab banner" width="100%"/>
 </p>
 
 <p align="center">
